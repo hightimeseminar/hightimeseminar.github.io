@@ -144,10 +144,28 @@ subtitle: Online seminar series 2026
     <h3 style="margin: 0 0 10px 0; color: #333; font-size: 1em; font-weight: normal; font-style: italic; line-height: 1.3;">
       {{ upcoming.title }}
     </h3>
+    <!-- Presentation Subititle for short talks 1 -->
+    <h3 style="margin: 0 0 10px 0; color: #333; font-size: 1em; font-weight: normal; font-style: italic; line-height: 1.3;">
+      <br/>
+      {{ upcoming.subtitle1 }}
+    </h3>
     <!-- Speaker Name -->
     <p style="margin: 0 0 8px 0; color: #575757; font-size: 1em;">
       <strong>{{ upcoming.speaker }}</strong>
     </p>
+    <div style="margin: 12px 0 0 0; color: #575757; font-size: 1em; line-height: 1.6;">
+   {{ upcoming.abstractshort }}
+</div>
+<br/>
+    <!-- Presentation Subititle for short talks 2 -->
+    <h3 style="margin: 0 0 10px 0; color: #333; font-size: 1em; font-weight: normal; font-style: italic; line-height: 1.3;">
+      {{ upcoming.subtitle2 }}
+    </h3>
+    <!-- Speaker Name 2 FOR SHORT TALKS -->
+    <p style="margin: 0 0 8px 0; color: #575757; font-size: 1em;">
+      <strong>{{ upcoming.speaker2 }}</strong>
+    </p>
+    
     {% if upcoming.abstract %}
 <div style="margin: 12px 0 0 0; color: #575757; font-size: 1em; line-height: 1.6;">
   <strong>Abstract:</strong> {{ upcoming.abstract }}

@@ -481,7 +481,7 @@ it contains a massless spin-2 mode with a Lorentzian dispersion
      1 DECEMBER
      ======================================================= -->
 
-<div class="talk-card talk-placeholder">
+<!--<div class="talk-card talk-placeholder">
 
   <div class="talk-date">
     1 December 2026
@@ -525,7 +525,7 @@ takes place for quantum gravity, such a mechanism may resolve the problem
 of ghosts. 
   </div>
 
-</div>
+</div> -->
 
 
 
@@ -548,19 +548,43 @@ of ghosts.
 </div>
 
   <h3 class="talk-title">
-    TBA
+    Short talks
+    <div style="padding-left: 0.5em; margin: 0.5em 0;">
+    1. Soliton formation when space and time exhcange roles
+    </div>
   </h3>
 
+   <div class="talk-speaker">
+    <strong><div style="padding-left: 0.5em; margin: 0.5em 0;">
+    1. Takano Taira
+    <span class="talk-affiliation">RIKEN, Quantum Computing Japan</span>
+    </div></strong>
+  </div>
+
+  <div class="talk-abstract">
+    <strong>Abstract.</strong>
+    TBA
+  </div>
+
+   <h3 class="talk-title">
+    <div style="padding-left: 0.5em; margin: 0.5em 0;">
+    2. Conformal bi-Hamiltonian structure in an interacting higher time derivative theory
+    </div>
+  </h3>
+
+
   <div class="talk-speaker">
-    <strong>TBA</strong>
-    <span class="talk-affiliation">TBA</span>
+    <strong><div style="padding-left: 0.5em; margin: 0.5em 0;">
+    2. Alexander Felski
+    <span class="talk-affiliation">Tohoku University, AIMR, Japan</span>
+    </div></strong>
   </div>
 
    <div class="talk-abstract">
     <strong>Abstract.</strong>
     TBA
   </div>
-
+  
 </div>
 
 <!-- =======================================================

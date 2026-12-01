@@ -1,23 +1,20 @@
 
-date: "01 December, 2026"
-title: "Confinement of ghosts and stability in higher derivative quantum gravity"
-speaker: "Ilya L. Shapiro"
+date: "15 December 2026"
 
-abstract: |
-  The presence of higher derivatives in the gravitational action is required for 
-  renormalizability in semiclassical and quantum gravity.  On the other hand, 
-  higher derivatives produce unphysical massive ghosts, making classical 
-  solutions unstable and quantum theory non-unitary. We discuss different 
-  aspects of this problem. In particular, trying to resolve the contradiction, 
-  we explore different possibilities related to the natural cut-off 
-  on the energy density of gravitons. If this density is far below the Planck 
-  order of magnitude, the ghost may be present in the particle spectrum of 
-  the theory, but it cannot be generated from the vacuum. The most promising 
-  scheme is related to superrenormalizable versions of quantum gravity. In 
-  this case, there may be a pair of complex conjugate massive poles and it is 
-  possible that the complex ghost-like states form normal bound states. For a 
-  while, this mechanism was described only for a simplified toy model that 
-  reproduces the general structure of the ghost-like poles. This model is far 
-  from the real quantum gravity. However, assuming that the same situation 
-  takes place for quantum gravity, such a mechanism may resolve the problem 
-  of ghosts. 
+title: "Short talks"
+
+subtitle1: "1. Soliton formation when space and time exchange roles"
+speaker: "Takano Taira"
+abstractshort: "TBA"
+
+
+subtitle2: "2. Conformal bi-Hamiltonian structure in an interacting higher time derivative theory"
+speaker2: "Alexander Felski"
+
+abstract: | 
+  TBA
+
+# For standard talks fill out title speaker and abstract and date. Leave others blank. 
+# For short talks put "short talks" in title. 
+# For short talks, fill out subtitle 1, speaker and abstract short with title speaker and abstracctshort for the first talk
+# For the seconf talk, fill out subtitle 2, speaker 2 and abstract with the title speaker and abstract for the second talk.
