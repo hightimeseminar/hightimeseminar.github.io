@@ -557,13 +557,21 @@ of ghosts.
    <div class="talk-speaker">
     <strong><div style="padding-left: 0.5em; margin: 0.5em 0;">
     1. Takano Taira
-    <span class="talk-affiliation">RIKEN, Quantum Computing Japan</span>
+    <span class="talk-affiliation">RIKEN, Quantum Computing, Japan</span>
     </div></strong>
   </div>
 
   <div class="talk-abstract">
     <strong>Abstract.</strong>
-    TBA
+    Solitary waves are localized nonlinear waves that propagate without changing their shape. Solitons are a special class of solitary waves that retain their shapes even after colliding with one another. Such waves can emerge naturally from localized disturbances, as famously observed by John Scott Russell in 1834. Their emergence has subsequently been investigated in controlled water-wave experiments [1], while related solitary waves have also been observed in the ocean [2]. For integrable systems, conservation laws provide a powerful method for predicting the number and amplitudes of solitons that can emerge from a given initial disturbance [3].
+    <br/> <br/>
+    In this talk, I will explore what happens to this familiar phenomenon when the roles of space and time are exchanged. Such an interchange transforms conventional integrable equations, including the Korteweg–de Vries equation, into higher time-derivative field theories. Using conservation laws and numerical simulations, we investigate whether localized disturbances can still evolve into solitons. We find that conservation laws restrict the higher time-derivative KdV equation to two-soliton configurations, whose formation may be obstructed by singularities. In contrast, the higher time-derivative mKdV equation permits arbitrary numbers of solitons, with numerical simulations exhibiting spreading oscillations that remain finite in amplitude [4].
+    <br/> <br/>
+    References
+    [1] J. L. Hammack and H. Segur, The Korteweg–de Vries equation and water waves. Part 2. Comparison with experiments, J. Fluid Mech. 65, 289–314 (1974).<br/> 
+    [2] M. H. Alford et al., The formation and fate of internal waves in the South China Sea, Nature 521, 65–69 (2015).<br/>
+    [3] Yu. A. Berezin and V. I. Karpman, Nonlinear evolution of disturbances in plasmas and other dispersive media, Sov. Phys. JETP 24, 1049–1056 (1967).<br/>
+    [4] A. Fring, T. Taira, and B. Turner, Nonlinear evolution of disturbances in higher time-derivative theories, JHEP 09, 199 (2024).<br/>
   </div>
 
    <h3 class="talk-title">
@@ -576,13 +584,18 @@ of ghosts.
   <div class="talk-speaker">
     <strong><div style="padding-left: 0.5em; margin: 0.5em 0;">
     2. Alexander Felski
-    <span class="talk-affiliation">Tohoku University, AIMR, Japan</span>
+    <span class="talk-affiliation">AIMR, Tohoku University, Japan</span>
     </div></strong>
   </div>
 
    <div class="talk-abstract">
     <strong>Abstract.</strong>
-    TBA
+    The Pais–Uhlenbeck model, a canonical example of a fourth-order differential system, is a paradigmatic example of higher time-derivative theories. Despite having an unbounded Ostrogradsky Hamiltonian, its multi-Hamiltonian structure, in conjunction with the Lie symmetries of the dynamical equation, can be utilized to construct distinct, but compatible, Poisson bracket formulations that preserve the system’s dynamics. Amongst other possibilities, this allows the recasting of the model in a positive definite manner while leaving the dynamical flow unchanged. 
+    <br/> <br/>
+    Introducing interactions to higher time-derivative theories, however, generally challenges their stability further and poses a difficult problem. 
+    Going beyond the Pais-Uhlenbeck model, we here analyse an interacting extension of the theory, tied to the Hénon–Heiles system, which admits closed-form solutions. 
+    Its dynamics preserves a bi-Hamiltonian structure, but only in a conformal sense: the two formulations agree up to a phase-space-dependent factor, amounting to a reparametrisation of time. 
+    The behaviour of this phase-space-dependent factor signals where the structure breaks down and stability is lost.
   </div>
   
 </div>
