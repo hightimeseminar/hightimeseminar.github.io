@@ -567,7 +567,7 @@ of ghosts.
     <br/> <br/>
     In this talk, I will explore what happens to this familiar phenomenon when the roles of space and time are exchanged. Such an interchange transforms conventional integrable equations, including the Korteweg–de Vries equation, into higher time-derivative field theories. Using conservation laws and numerical simulations, we investigate whether localized disturbances can still evolve into solitons. We find that conservation laws restrict the higher time-derivative KdV equation to two-soliton configurations, whose formation may be obstructed by singularities. In contrast, the higher time-derivative mKdV equation permits arbitrary numbers of solitons, with numerical simulations exhibiting spreading oscillations that remain finite in amplitude [4].
     <br/> <br/>
-    References
+    References<br/>
     [1] J. L. Hammack and H. Segur, The Korteweg–de Vries equation and water waves. Part 2. Comparison with experiments, J. Fluid Mech. 65, 289–314 (1974).<br/> 
     [2] M. H. Alford et al., The formation and fate of internal waves in the South China Sea, Nature 521, 65–69 (2015).<br/>
     [3] Yu. A. Berezin and V. I. Karpman, Nonlinear evolution of disturbances in plasmas and other dispersive media, Sov. Phys. JETP 24, 1049–1056 (1967).<br/>
@@ -728,8 +728,8 @@ in 6 dimensions. It is rather beautiful: in particular, it is asymptotically fre
   </h3>
 
   <div class="talk-speaker">
-    <strong>Takano Taira/Alexander Felski</strong>
-    <span class="talk-affiliation">RIKEN/Tohoku University, AIMR</span>
+    <strong>TBA</strong>
+    <span class="talk-affiliation">TBA</span>
   </div>
 
 </div>
