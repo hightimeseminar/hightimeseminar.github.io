@@ -550,7 +550,7 @@ of ghosts.
   <h3 class="talk-title">
     Short talks
     <div style="padding-left: 0.5em; margin: 0.5em 0;">
-    1. Soliton formation when space and time exhcange roles
+    1. Soliton formation when space and time exchange roles
     </div>
   </h3>
 
