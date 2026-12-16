@@ -41,12 +41,25 @@ permalink: /archive/
   {% for talk in sorted_talks %}
   <div class="talk-window" style="margin-bottom: 20px;">
     <details style="border: 1px solid #ddd; padding: 20px; border-radius: 25px; background-color: #eeeeee85; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
-      
       <summary style="cursor: pointer; list-style: none; outline: none;">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
           <div>
             <h3 style="margin: 0 0 5px 0; color: #555;"> {{ talk.title }}</h3>
-            <strong style="color: #555;">Speaker:</strong> {{ talk.speaker }} &nbsp;|&nbsp; <strong style="color: #555;">Date:</strong> {{ talk.date }}
+            <strong style="color: #555;">Speaker:</strong> {{ talk.speaker }} <strong style="color: #555;"></strong> {{ talk.speaker2 }}  &nbsp;|&nbsp; <strong style="color: #555;">Date:</strong> {{ talk.date }}
+
+            <!-- Presentation Subtitle for short talks 1 -->
+            {% if talk.subtitle1 %}
+            <h3 style="margin: 20px 0 0 0; color: #333; font-size: 1em; font-weight: normal; font-style: italic; line-height: 1.3;">
+              {{ talk.subtitle1 }}
+            </h3>
+            {% endif %}
+
+            <!-- Presentation Subtitle for short talks 2 -->
+            {% if talk.subtitle2 %}
+            <h3 style="margin: 10px 0 0 0; color: #333; font-size: 1em; font-weight: normal; font-style: italic; line-height: 1.3;">
+              {{ talk.subtitle2 }}
+            </h3>
+            {% endif %}
           </div>
           <span style="color: #555; font-size: 0.9em; background-color: #fff; border: 1px solid #ddd; padding: 6px 14px; border-radius: 20px; margin-top: 10px; display: inline-block; transition: all 0.2s; font-weight: 500;">
             ➕ Show Details & Video
@@ -61,6 +74,9 @@ permalink: /archive/
         
         <h4>Abstract</h4>
         <p style="margin-bottom: 20px;">{{ talk.abstract }}</p>
+
+        <h4>Abstract</h4>
+        <p style="margin: 12px 0 0 0; color: #575757; font-size: 1em; line-height: 1.6;">{{ talk.abstractshort }}</p>
 
         <!-- COMMENTED OUT ABOUT THE SPEAKER SECTION
         <h4>About the Speaker</h4>
