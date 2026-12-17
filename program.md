@@ -711,8 +711,8 @@ in 6 dimensions. It is rather beautiful: in particular, it is asymptotically fre
   </h3>
 
   <div class="talk-speaker">
-    <strong>Takano Taira/Alexander Felski</strong>
-    <span class="talk-affiliation">RIKEN/Tohoku University, AIMR</span>
+    <strong>TBA</strong>
+    <span class="talk-affiliation">TBA</span>
   </div>
 
 </div>
